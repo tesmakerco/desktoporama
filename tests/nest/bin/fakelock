@@ -1,0 +1,4 @@
+#!/bin/sh
+# Stands in for every lock command: writes down that it was asked.
+echo "$(basename "$0") $*" >> "${NEST_OUT:-/tmp}/lock.log"
+exit "${FAKELOCK_EXIT:-0}"

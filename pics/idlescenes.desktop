@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Idle Scenes
+Comment=Snow, rain or worms over your desktop while you are away
+Exec=idlescenes
+Icon=idlescenes
+Categories=Utility;Settings;

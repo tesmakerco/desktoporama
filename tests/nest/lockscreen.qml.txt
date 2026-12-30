@@ -1,0 +1,9 @@
+// A real session lock for the tests (needs quickshell): shows for a while, then lets go.
+import QtQuick
+import Quickshell
+import Quickshell.Wayland
+ShellRoot {
+  WlSessionLock { id: l; locked: true; WlSessionLockSurface { color: "#204020" } }
+  Timer { interval: 6000; running: true; onTriggered: { l.locked = false; quit.start() } }
+  Timer { id: quit; interval: 200; onTriggered: Qt.quit() }
+}

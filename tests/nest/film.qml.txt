@@ -1,0 +1,5 @@
+// A window that keeps the screen on, as a playing film does.
+import QtQuick
+import Quickshell
+import Quickshell.Wayland
+FloatingWindow { id: w; color: "#303030"; IdleInhibitor { window: w; enabled: true } }
