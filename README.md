@@ -4,9 +4,9 @@ A library of vivariums. A vivarium is a screensaver with something living in it:
 fish tank, or worms, over a frozen picture of your desktop. Leave it alone and it slowly takes the
 desktop over; touch it and, after a while, you can play in it.
 
-This is the app for any Linux desktop, with a window of its own. On Omarchy there is also
-[Desktoporama for Omarchy](https://github.com/tesmakerco/desktoporama-omarchy), which sits in the bar. That
-one also has Ants, settings for each vivarium and a guide to make your own. None of that is in here yet.
+This is the main app, with a window of its own. For people who use Omarchy there is also [an add-on for
+its bar](https://github.com/tesmakerco/desktoporama-omarchy). That one also has Ants, settings for each
+vivarium and a guide to make your own. None of that is in here yet.
 
 ![Snow piling up over a desktop](docs/snow.jpg)
 
