@@ -224,7 +224,7 @@ public:
     exe.replace(u'\\', QStringLiteral("\\\\")).replace(u'"', QStringLiteral("\\\"")).replace(u'%', QStringLiteral("%%"));
     QFile f(path);
     if (!QDir().mkpath(dir) || !f.open(QIODevice::WriteOnly)) return false;
-    return f.write(QStringLiteral("[Desktop Entry]\nType=Application\nName=Idle Scenes\nExec=\"%1\" --background\nIcon=idlescenes\n").arg(exe).toUtf8()) > 0;
+    return f.write(QStringLiteral("[Desktop Entry]\nType=Application\nName=Desktoporama\nExec=\"%1\" --background\nIcon=idlescenes\n").arg(exe).toUtf8()) > 0;
   }
 
 private:

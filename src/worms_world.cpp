@@ -210,7 +210,7 @@ bool WormsDirt::touched(const uchar *px, int bx, int by) const {
   for (int y = y0; y < y1; y++) {
     const uchar *p = px + (size_t(y) * m_cw + x0) * 4;
     uint odd = 0;
-    for (int x = x0; x < x1; x++, p += 4) odd |= uint(p[0] ^ 255) | p[1];
+    for (int x = x0; x < x1; x++, p += 4) odd |= uint(p[0] ^ 255) | p[1] | uint(p[3] ^ 255);
     if (odd) return true;
   }
   return false;
@@ -275,7 +275,7 @@ QSGNode *WormsDirt::updatePaintNode(QSGNode *old, UpdatePaintNodeData *) {
     if (!m_stale[i] && n->texture()) continue;
     m_stale[i] = 0;
     const int x = int(i) % tw * Tile, y = int(i) / tw * Tile, w = qMin(Tile, m_cw - x), h = qMin(Tile, m_ch - y);
-    const QImage tile(px + (size_t(y) * m_cw + x) * 4, w, h, qsizetype(m_cw) * 4, QImage::Format_RGBX8888);
+    const QImage tile(px + (size_t(y) * m_cw + x) * 4, w, h, qsizetype(m_cw) * 4, QImage::Format_RGBA8888_Premultiplied);   // four plain numbers: "premultiplied" keeps Qt from touching them
     n->setTexture(window()->createTextureFromImage(tile.copy()));   // the upload comes later: it needs its own copy
     n->setRect(x, y, w, h);
   }

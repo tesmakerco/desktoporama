@@ -34,7 +34,7 @@ int main(int argc, char **argv) {
   signal(SIGPIPE, SIG_IGN);
 #endif
   QCoreApplication::setApplicationName(QStringLiteral("idlescenes"));
-  QGuiApplication::setApplicationDisplayName(QStringLiteral("Idle Scenes"));
+  QGuiApplication::setApplicationDisplayName(QStringLiteral("Desktoporama"));
   QGuiApplication::setDesktopFileName(QStringLiteral("idlescenes"));
 
   if (first == "--plan") {

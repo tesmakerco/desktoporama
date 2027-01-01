@@ -12,7 +12,7 @@ Window {
   property bool settledIn: false
   readonly property bool sized: width >= info.w - 2 && height >= info.h - 2
 
-  title: "Idle Scenes"
+  title: "Desktoporama"
   flags: Qt.Window | Qt.FramelessWindowHint | Qt.WindowStaysOnTopHint
   color: "transparent"
   // Some desktops give the window its full size only a moment after it appears.

@@ -1,8 +1,12 @@
-# Idle Scenes
+# Desktoporama
 
-A screensaver of its own: snow, rain with a fish tank, or worms, over a frozen picture of
-your desktop. Leave it alone and it takes the desktop over; touch it and, after a while,
-you can play in it.
+A library of vivariums. A vivarium is a screensaver with something living in it: snow, rain with a
+fish tank, or worms, over a frozen picture of your desktop. Leave it alone and it slowly takes the
+desktop over; touch it and, after a while, you can play in it.
+
+This is the app for any Linux desktop, with a window of its own. On Omarchy there is also
+[Desktoporama for Omarchy](https://github.com/tesmakerco/desktoporama-omarchy), which sits in the bar. That
+one also has Ants, settings for each vivarium and a guide to make your own. None of that is in here yet.
 
 ![Snow piling up over a desktop](docs/snow.jpg)
 
@@ -36,6 +40,10 @@ allows it (Hyprland, Sway); otherwise the desktop portal, which may ask once for
 
 Esc leaves. Started by hand a scene can be played at once. Started by an idle computer, any
 key or mouse movement ends it for the first 2 minutes.
+
+**If you had Idle Scenes:** this is the same app with a new name. Pull, build again, and your settings
+and "start when idle" stay as they were. The program is still called `idlescenes`, and GitHub sends the
+old address on to this one.
 
 ## How to play
 

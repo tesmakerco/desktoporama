@@ -10,7 +10,7 @@ ApplicationWindow {
   readonly property color soft: "#97a1b2"
   readonly property color accent: "#8fb8ee"
 
-  title: "Idle Scenes"
+  title: "Desktoporama"
   width: 620
   height: page.implicitHeight + 56
   minimumWidth: 520

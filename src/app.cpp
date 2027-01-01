@@ -160,7 +160,7 @@ void App::tray() {
     m_menu->addSeparator();
     m_menu->addAction(tr("Quit"), qApp, &QCoreApplication::quit);
     m_tray = new QSystemTrayIcon(QApplication::windowIcon(), this);
-    m_tray->setToolTip(QStringLiteral("Idle Scenes"));
+    m_tray->setToolTip(QStringLiteral("Desktoporama"));
     m_tray->setContextMenu(m_menu);
     connect(m_tray, &QSystemTrayIcon::activated, this, [this](QSystemTrayIcon::ActivationReason r) { if (r == QSystemTrayIcon::Trigger) openWindow(); });
   }

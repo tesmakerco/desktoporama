@@ -6,7 +6,7 @@ qml=$(command -v qml || echo /usr/lib/qt6/bin/qml)
 export QT_FORCE_STDERR_LOGGING=1
 conf=$XDG_CONFIG_HOME/idlescenes/idlescenes.ini; mkdir -p "$(dirname "$conf")"; echo "[General]" > "$conf"
 set_() { echo "$1=$2" >> "$conf"; }
-windows() { hyprctl -j clients | jq '[.[]|select(.title=="Idle Scenes")]|length'; }
+windows() { hyprctl -j clients | jq '[.[]|select(.title=="Desktoporama")]|length'; }
 locked() { hyprctl -j monitors | jq -e 'any(.[]; (.solitaryBlockedBy // [])|index("LOCK"))' >/dev/null; }
 child() { pgrep -u "$UID" -f -- "^$(realpath "$app") --run" | while read -r p; do tr '\0' '\n' < /proc/$p/environ | grep -qx "NEST_RUN=$NEST_RUN" && echo "$p"; done; }
 until_() { local n=$(($1 * 10)); shift; for ((i = 0; i < n; i++)); do "$@" && return 0; sleep 0.1; done; return 1; }
